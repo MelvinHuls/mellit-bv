@@ -1,6 +1,6 @@
 baseURL = "/"
 title = "Home"
-languageCode = "en-us"
+locale = "en-us"
 defaultContentLanguage = "en"
 paginate = "7"
 theme = "spectral"
@@ -138,12 +138,7 @@ linkedin = "melvin-hulsmans-4545982b4"
 
 [languages.en]
 weight = 0
-languageName = "English"
+label = "English"
 
-[languages.de]
-weight = 10
-languageName = "Deutsch"
-
-[languages.es]
-weight = 10
-languageName = "Español"
+[security]
+allowContent = ['! ^text/org$']
